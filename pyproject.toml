@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["benchmark", "runner", "BenchmarkConfig"]
+
+[project]
+name = "benchrunner"
+version = "0.1.0"
+
+[project.scripts]
+benchmark = "Benchmark:main"
